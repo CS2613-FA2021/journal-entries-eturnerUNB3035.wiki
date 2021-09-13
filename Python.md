@@ -10,9 +10,7 @@ No types declaration, types inferred
 
 
 message = 'And now for something completely different' (String)
-
 n = 17 (int)
-
 pi = 3.14159 (floating point)
 
 

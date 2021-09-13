@@ -1,9 +1,9 @@
 Welcome to the Emma's Journal pages!
 
-#Python
+# Python
 
-#Javascript
+# Javascript
 
-#Racket
+# Racket
 
-#Matlab
+# Matlab

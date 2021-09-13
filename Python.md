@@ -17,6 +17,7 @@ Same as other languages, except exponentiation
 
 ### Input and Output
 https://www.programiz.com/python-programming/input-output-import
+
 Output:
 ex: print('message')
 
